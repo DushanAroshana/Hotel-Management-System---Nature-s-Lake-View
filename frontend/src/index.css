@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes float-delay {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-float-delay {
+    animation: float-delay 3s ease-in-out 1.5s infinite;
+}
+
+body {
+  font-family: 'Poppins', 'Inter', 'Roboto', Arial, sans-serif;
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+  min-height: 100vh;
+  color: #222;
+  transition: background 0.5s;
+}
+
+.card {
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 24px 0 rgba(80, 80, 180, 0.08);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: box-shadow 0.3s;
+}
+.card:hover {
+  box-shadow: 0 8px 32px 0 rgba(80, 80, 180, 0.16);
+}
+
+button, .btn {
+  transition: transform 0.1s, box-shadow 0.2s, background 0.2s;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+button:hover, .btn:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 2px 8px 0 rgba(80, 80, 180, 0.10);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  background: #e0e7ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #a5b4fc;
+  border-radius: 8px;
+}
+
+/* Dark mode base */
+body.dark {
+  background: linear-gradient(120deg, #232946 0%, #121629 100%);
+  color: #f4f4f4;
+}
+.card.dark {
+  background: #232946;
+  color: #f4f4f4;
+}
+
+/* Add Staff Member Section - Creative Styles */
+.add-staff-container {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  backdrop-filter: blur(8px);
+  border-radius: 2rem;
+  padding: 2.5rem 2rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.add-staff-container::before {
+  content: '';
+  position: absolute;
+  top: -40px; left: -40px;
+  width: 120px; height: 120px;
+  background: linear-gradient(135deg, #a5b4fc 0%, #38bdf8 100%);
+  opacity: 0.18;
+  border-radius: 50%;
+  z-index: 0;
+}
+.add-staff-container h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #147874;
+  background: none;
+  -webkit-background-clip: unset;
+  -webkit-text-fill-color: unset;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+.add-staff-container form {
+  position: relative;
+  z-index: 1;
+}
+.add-staff-container input[type="text"],
+.add-staff-container input[type="email"],
+.add-staff-container input[type="password"],
+.add-staff-container input[type="number"],
+.add-staff-container input[type="date"],
+.add-staff-container input[type="file"],
+.add-staff-container select {
+  background: rgba(255,255,255,0.85);
+  border: 2px solid #a5b4fc;
+  border-radius: 1rem;
+  padding: 0.75rem 1.1rem;
+  margin-top: 0.3rem;
+  margin-bottom: 1.1rem;
+  font-size: 1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px 0 rgba(80, 80, 180, 0.06);
+}
+.add-staff-container input:focus,
+.add-staff-container select:focus {
+  border-color: #38bdf8;
+  outline: none;
+  box-shadow: 0 0 0 2px #38bdf833;
+}
+.add-staff-container label {
+  font-weight: 500;
+  color: #147874;
+  letter-spacing: 0.5px;
+}
+.add-staff-container button[type="submit"] {
+  background: #147874 !important;
+  color: #fff !important;
+  font-size: 1.1rem;
+  padding: 0.9rem 0;
+  border: none;
+  border-radius: 1.5rem;
+  width: 100%;
+  margin-top: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 16px 0 rgba(20, 120, 116, 0.10);
+  transition: background 0.2s, transform 0.1s;
+}
+.add-staff-container button[type="submit"]:hover {
+  background: #0e5c58 !important;
+  transform: scale(1.03);
+}
+.add-staff-container .text-red-600 {
+  font-size: 0.97rem;
+  margin-top: -0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+/* For the main Add New Staff Member button on the list page */
+.add-staff-btn-main {
+  background: #147874 !important;
+  color: #fff !important;
+  border-radius: 1rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+.add-staff-btn-main:hover {
+  background: #0e5c58 !important;
+  transform: scale(1.04);
+}
+
